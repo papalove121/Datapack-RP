@@ -12,6 +12,12 @@
     },
     {
       "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "civilization:item/emerald_sword"
+    },
+    {
+      "predicate": {
         "custom_model_data": 3
       },
       "model": "civilization:item/dragon_katana"
