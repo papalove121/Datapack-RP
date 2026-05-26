@@ -1,0 +1,1 @@
+give @s minecraft:diamond_sword[minecraft:item_name='{"text":"EMERALD SWORD","italic":false,"color":"green","bold":true}',minecraft:custom_data={civilization:{id:"emerald_sword",emerald_kills:0}},minecraft:custom_model_data=2,minecraft:lore=['{"text":"Kills: 0/15","italic":false,"color":"dark_green"}']] 1

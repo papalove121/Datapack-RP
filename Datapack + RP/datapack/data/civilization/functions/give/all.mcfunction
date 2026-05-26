@@ -1,0 +1,3 @@
+function civilization:give/excalibur_sword
+function civilization:give/emerald_sword
+function civilization:give/dragon_katana

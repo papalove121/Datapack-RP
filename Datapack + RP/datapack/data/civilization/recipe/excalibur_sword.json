@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_sword"
+    },
+    {
+      "item": "minecraft:diamond_block"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {
+        "text": "EXCALIBUR",
+        "italic": false,
+        "color": "gold",
+        "bold": true
+      },
+      "minecraft:custom_data": {
+        "civilization": {
+          "id": "excalibur_sword"
+        }
+      },
+      "minecraft:custom_model_data": 1
+    }
+  }
+}

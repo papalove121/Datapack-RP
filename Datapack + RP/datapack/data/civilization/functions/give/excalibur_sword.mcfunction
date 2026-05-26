@@ -1,0 +1,1 @@
+give @s minecraft:carrot_on_a_stick[minecraft:item_name='{"text":"EXCALIBUR","italic":false,"color":"gold","bold":true}',minecraft:custom_data={civilization:{id:"excalibur_sword"}},minecraft:custom_model_data=1] 1

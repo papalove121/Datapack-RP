@@ -1,0 +1,173 @@
+info:
+  namespace: civilization
+items:
+  artemis_bow:
+    display_name: Artemis Bow
+    enchants:
+      - power:7
+    resource:
+      material: BOW
+      model_path: item/tools/artemis_bow/default.json
+      generate: false
+  dragon_katana:
+    display_name: Dragon Katana
+    enchants:
+      - unbreaking:4
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 10
+        attackSpeed: 1.6
+    resource:
+      material: DIAMOND_SWORD
+      model_path: item/tools/dragon_katana
+      generate: false
+  emerald_sword:
+    display_name: Emerald Sword
+    enchants:
+      - looting:4
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 8.5
+        attackSpeed: 1.6
+    resource:
+      material: DIAMOND_SWORD
+      model_path: item/tools/emerald_sword
+      generate: false
+  lumberjack_axe:
+    display_name: Lumberjack's Axe
+    enchants:
+      - efficiency:7
+      - sharpness:6
+    durability:
+      max_durability: 3001
+    resource:
+      material: DIAMOND_AXE
+      model_path: item/tools/lumberjack_axe
+      generate: false
+  magma_club:
+    display_name: Magma Club
+    enchants:
+      - fire_aspect:3
+    attribute_modifiers:
+       mainhand:
+         attackDamage: 9
+         attackSpeed: 1.8
+    resource:
+      material: DIAMOND_SWORD
+      model_path: item/tools/magma_club
+      generate: false
+  wither_sickle:
+    display_name: Wither Sickle
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 6.1
+        attackSpeed: 20
+    resource:
+      material: DIAMOND_SWORD
+      model_path: item/tools/sickles
+      generate: false
+  smelters_pickaxe:
+    display_name: Smelters Pickaxe
+    enchants:
+      - efficiency:5
+      - fortune:3
+      - auto_smelt:1
+    resource:
+      material: NETHERITE_PICKAXE
+      model_path: item/tools/smelters_pickaxe
+      generate: false
+  midas_sword:
+    display_name: Midas Sword
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 9
+        attackSpeed: 1.6
+    resource:
+      material: NETHERITE_SWORD
+      model_path: item/tools/midas_sword
+      generate: false
+  miner_pickaxe:
+    display_name: Miner Pickaxe
+    enchants:
+      - efficiency:7
+      - fortune:4
+    resource:
+      material: NETHERITE_PICKAXE
+      model_path: item/tools/miner_pickaxe
+      generate: false
+  mjolnir: 
+    display_name: Mjolnir
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 14
+        attackSpeed: 0.8
+    resource:
+      model_path: item/tools/mjolnir
+      generate: false
+      material: IRON_AXE
+  warrior_sword:
+    display_name: Warrior Sword
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 9.5
+        attackSpeed: 1.2
+    resource:
+      material: DIAMOND_SWORD
+      generate: false
+      model_path: item/tools/warrior_sword
+  reaper_scythe:
+    display_name: Reaper Scythe
+    attribute_modifiers:
+      mainhand:
+        attackDamage: 5
+        attackSpeed: 20
+    resource:
+      material: NETHERITE_SWORD
+      model_path: item/tools/reaper_scythe
+      generate: false
+recipes:
+  crafting_table:
+    dragon_katana:
+      enabled: true
+      pattern:
+        - HHH
+        - HDH
+        - WEW
+      ingredients:
+        D: DRAGON_EGG
+        H: DRAGON_HEAD
+        E: END_ROD
+        W: ENDER_EYE
+      result:
+        item: civilization:dragon_katana
+        amount: 1
+    emerald_sword:
+      enabled: true
+      pattern:
+        - XEE
+        - EEE
+        - SEX
+      ingredients:
+        E: EMERALD_BLOCK
+        S: OAK_LOG
+      result:
+        item: civilization:emerald_sword
+        amount: 1
+    mjolnir:
+      enabled: true
+      pattern:
+        - XLX
+        - XAX
+        - XMX
+      ingredients:
+        L: LODESTONE
+        A: DIAMOND_AXE
+        M: MAGMA_CREAM
+      result:
+        item: civilization:mjolnir
+        amount: 1
+
+
+
+      
+# /udz6simhTer5oaoP6FqNvqzSgrZo2h8SvuqCAWV59rxxpuCbjKUTmO04TVgkaaeiKwCaKFY3CcY6K/oLCokN1FKKPxpbF/w8cg1dWAYxVQ=
